@@ -16,7 +16,7 @@ export function crumble(material, { uniforms, space, value }) {
     shader.fragmentShader = shader.fragmentShader
       .replace(
         '#include <common>',
-        `#include <common>\nuniform float uFront;\nvarying vec3 vSpace;\n${noise}\n${dissolve}`
+        `#include <common>\nuniform float uFront;\nuniform vec2 uFit;\nvarying vec3 vSpace;\n${noise}\n${dissolve}`
       )
       .replace(
         '#include <clipping_planes_fragment>',

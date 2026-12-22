@@ -92,7 +92,7 @@ export class Stage {
     const gltf = new GLTFLoader(this.manager);
     const url = (p) => `${import.meta.env.BASE_URL}assets/${p}`;
     const [hdr, letters, bust, objects] = await Promise.all([
-      new HDRLoader(this.manager).loadAsync(url('hdri/studio_small_09_1k.hdr')),
+      new HDRLoader(this.manager).loadAsync(url('hdri/studio_small_09.hdr')),
       gltf.loadAsync(url('models/letters.glb')),
       gltf.loadAsync(url('models/bust/marble_bust_01_1k.gltf')),
       gltf.loadAsync(url('models/objects.glb')),
@@ -141,7 +141,7 @@ export class Stage {
 
     // draw every actor once, so nothing compiles or uploads mid-scroll
     for (const s of this.solids.values()) s.mesh.visible = true;
-    this.renderer.compile(this.scene, this.camera);
+    await this.renderer.compileAsync(this.scene, this.camera);
     this.renderer.render(this.scene, this.camera);
     this.renderer.clear();
   }

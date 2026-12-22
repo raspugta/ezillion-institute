@@ -6,15 +6,17 @@ export class Solid {
   constructor(geometry, material) {
     geometry.computeBoundingBox();
     const { min, max } = geometry.boundingBox;
-    const h = (max.y - min.y).toFixed(4);
-    const y0 = min.y.toFixed(4);
-    const freq = (4.2 / (max.y - min.y)).toFixed(4);
 
-    this.uniforms = { uFront: { value: 2 }, uSpaceScale: { value: 1 } };
+    // uFit is (lowest y, height): sizes go in as numbers, not as GLSL, so every
+    // object shares one compiled shader
+    this.uniforms = {
+      uFront: { value: 2 }, uSpaceScale: { value: 1 },
+      uFit: { value: new THREE.Vector2(min.y, max.y - min.y) },
+    };
     crumble(material, {
       uniforms: this.uniforms,
       space: 'transformed',
-      value: `1.0 - ((vSpace.y - (${y0})) / ${h} * 0.5 + (snoise(vSpace * ${freq}) * 0.5 + 0.5) * 0.4 + (snoise(vSpace * ${freq} * 4.0) * 0.5 + 0.5) * 0.1)`,
+      value: `1.0 - ((vSpace.y - uFit.x) / uFit.y * 0.5 + (snoise(vSpace * 4.2 / uFit.y) * 0.5 + 0.5) * 0.4 + (snoise(vSpace * 16.8 / uFit.y) * 0.5 + 0.5) * 0.1)`,
     });
 
     this.geometry = geometry;
