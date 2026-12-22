@@ -1,0 +1,38 @@
+# Ezillion Institute website
+
+    npm install
+    npm run dev        # http://127.0.0.1:5173
+    npm run build      # static site in dist/, host it anywhere
+
+## Change the content
+
+Everything you are likely to edit is in `src/content.js`: courses, lengths,
+formats, colours, the four method steps and the admissions email. Add, remove
+or reorder courses there and the page adjusts.
+
+**Still placeholder:** the length, format, level and description of every
+course, and `admissions@example.com`.
+
+## Deploy
+
+Every push to `main` builds the site and publishes it to GitHub Pages
+(`.github/workflows/deploy.yml`). If the address changes, update the `og:`
+links in `index.html`.
+
+## How it works
+
+One number, `stage`, runs the page. `src/main.js` turns scroll into
+`stage`; the powder, 3D objects, colour floods and nav all read from it.
+
+- `src/stages.js`: the order of shapes, and the colour of each stage
+- `src/webgl/Letters.js`: the falling letters (physics)
+- `src/webgl/Dust.js`, `src/shaders/dust.vert`: the powder
+- `src/webgl/Solid.js`, `crumble.js`: solid objects forming from powder and breaking up
+- `tools/*.py`: Blender scripts that build the letters and course objects
+
+To rebuild the 3D files: `npm run assets` (needs Blender 4.1 or newer).
+
+## Credits
+
+Marble Bust 01 and Studio Small 09 from Poly Haven (CC0). Archivo and Archivo
+Black (SIL OFL). 3D noise by Ashima Arts (MIT).

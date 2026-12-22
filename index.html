@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ezillion Institute: become one in a zillion</title>
+  <meta name="description" content="Ezillion Institute teaches generative AI, vibe coding, game development, design, video editing and cybersecurity through real projects." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ezillion Institute" />
+  <meta property="og:description" content="Become one in a zillion. Courses in AI, code, games, design and video." />
+  <meta property="og:url" content="https://raspugta.github.io/ezillion-institute/" />
+  <meta property="og:image" content="https://raspugta.github.io/ezillion-institute/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#e1ecfb" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%231a3df2' d='M5 3h22v7H14v3h11v6H14v3h13v7H5z'/></svg>" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="backdrop" aria-hidden="true"><i></i></div>
+  <canvas class="webgl" aria-hidden="true"></canvas>
+
+  <p class="loading" role="status">Loading <span data-loaded>0</span>%</p>
+  <button class="skip" type="button" hidden>Skip</button>
+
+  <header class="nav">
+    <a href="#main" class="nav__name">Ezillion Institute</a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#programs">Courses</a>
+      <a href="#compare">Compare</a>
+      <a href="#method">How it works</a>
+    </nav>
+    <a href="#apply" class="button">Apply</a>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <h1 class="hero__title">
+        <span class="line"><span>Become one</span></span>
+        <span class="line"><span>in a zillion</span></span>
+      </h1>
+      <div class="hero__foot">
+        <p>Ezillion is an institute for people who learn by making. Courses in AI, code, games, design and video, with real projects and mentors who do the work themselves.</p>
+        <a href="#programs" class="button button--large">See the courses</a>
+      </div>
+    </section>
+
+    <section class="statement" id="statement">
+      <div class="statement__pin">
+        <p class="statement__text">You learn a thing here by making it. Each week brings a real problem, a deadline, and a mentor who has solved it before.</p>
+      </div>
+    </section>
+
+    <section class="programs" id="programs" aria-label="Courses">
+      <div class="programs__pin">
+        <div class="programs__panels"></div>
+        <ul class="programs__index"></ul>
+      </div>
+    </section>
+
+    <section class="compare" id="compare">
+      <h2>Every course, side by&nbsp;side</h2>
+      <table>
+        <thead>
+          <tr><th scope="col">Course</th><th scope="col">Length</th><th scope="col">Format</th><th scope="col">Before you start</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="method" id="method">
+      <h2>How a course runs</h2>
+      <ol></ol>
+    </section>
+
+    <section class="apply" id="apply">
+      <h2>Take your&nbsp;seat</h2>
+      <form class="form" novalidate>
+        <label class="field"><span>Your name</span><input name="name" autocomplete="name" required /></label>
+        <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" required /></label>
+        <label class="field"><span>Course</span><select name="program"></select></label>
+        <label class="field"><span>What do you want to make?</span><textarea name="message" rows="3"></textarea></label>
+        <p class="form__error" role="alert"></p>
+        <button class="button button--large" type="submit">Write to admissions</button>
+        <p class="form__note">This opens your email app with everything filled in.</p>
+      </form>
+    </section>
+
+    <section class="finale" id="finale" aria-label="Ezillion">
+      <footer class="footer">
+        <p>© <span data-year></span> Ezillion Institute</p>
+        <a data-email></a>
+        <button type="button" class="link" data-replay>Drop the letters again</button>
+        <a href="#main">Back to top</a>
+      </footer>
+    </section>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
