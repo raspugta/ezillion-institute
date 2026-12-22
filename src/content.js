@@ -1,10 +1,12 @@
 // All copy that is likely to change lives here.
 //
-// PLACEHOLDERS: the lengths, formats, levels, blurbs and contact address below
+// PLACEHOLDERS: the lengths, formats, levels, blurbs and topics of the courses
 // were written to fill the layout. Replace them with Ezillion's real details.
 
 export const contact = {
-  email: 'admissions@example.com',
+  phone: '+91 77197 03227', // calls, and WhatsApp for the application form
+  instagram: 'ezillion.academy',
+  place: 'Amritsar, Punjab',
 };
 
 // One entry per course; add, remove or reorder freely, the page adjusts.
@@ -13,7 +15,7 @@ export const contact = {
 export const programs = [
   {
     title: 'Generative AI',
-    weeks: 16, format: 'Live online', level: 'No experience needed',
+    weeks: 16, format: 'On campus', level: 'No experience needed',
     blurb: 'Make text, images, sound and working assistants with AI, and learn to tell a good result from a confident wrong one.',
     modules: ['prompting', 'image and video models', 'chatbots', 'agents', 'automation'],
     mesh: 'network', bg: '#1a3df2', fg: '#ffffff', object: '#7f9dff', accent: '#e4ecff',
@@ -31,6 +33,13 @@ export const programs = [
     blurb: 'Start with a square that jumps. Finish with a game your friends refuse to put down.',
     modules: ['game design', 'Unity', 'C#', '3D worlds', 'playtesting'],
     mesh: 'gamepad', bg: '#2b22a8', fg: '#ffffff', object: '#6f7dff', accent: '#4fdcff',
+  },
+  {
+    title: 'Robotics and IoT',
+    weeks: 16, format: 'On campus', level: 'No experience needed',
+    blurb: 'Build machines that sense, move and report back. Wire them up, write the code, and find out why they drive into walls.',
+    modules: ['Arduino', 'ESP32', 'sensors and motors', 'Python', 'connected devices'],
+    mesh: 'robot', bg: '#5b95ff', fg: '#06123a', object: '#1030c4', accent: '#dff4ff',
   },
   {
     title: 'Graphic design',

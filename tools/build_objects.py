@@ -6,6 +6,7 @@ Run headless:  blender -b -P tools/build_objects.py
   network   generative AI       a ball of joined nodes
   bubble    vibe coding         a chat bubble that says </>
   gamepad   game development    a controller
+  robot     robotics and IoT    a robot's head and shoulders
   pencil    graphic design      a fat pencil
   clapper   video editing       a clapperboard with a play mark
   stack     product design      three slabs, offset
@@ -221,6 +222,22 @@ for x in (-0.36, 0.36):
     parts.append(tone(cylinder(0.2, 0.11, (x, F - 0.2, -0.1), 40, 0.04, face), 1))
     parts.append(tone(rounded_box((0.62, 0.34, 0.2), (x * 2.35, 0.02, 0.72), 0.08), 1))
 objects.append(finish(parts, "gamepad"))
+
+# --- robot: head with a visor, ears, aerial, shoulders ----------------------------
+side = (0, math.pi / 2, 0)
+parts = [
+    tone(plate(rect(-0.95, -0.55, 0.95, 0.75, 0.34), 1.15, 0.2, segments=6), 0),
+    tone(plate(rect(-0.7, -0.27, 0.7, 0.47, 0.26), 0.2, 0.05, y=-0.6), 1),
+    tone(rod((0, 0, 0.7), (0, 0, 1.12), 0.06), 0),
+    tone(sphere(0.17, (0, 0, 1.22)), 1),
+    tone(cylinder(0.3, 0.3, (0, 0, -0.66)), 1),
+    tone(plate([(-1.12, -1.42, 0.12), (1.12, -1.42, 0.12), (0.86, -0.76, 0.3), (-0.86, -0.76, 0.3)], 0.95, 0.14), 0),
+    tone(cylinder(0.13, 0.12, (0.42, -0.5, -1.1), 32, 0.035, (math.pi / 2, 0, 0)), 1),
+]
+for x in (-1, 1):
+    parts.append(tone(cylinder(0.27, 0.22, (x * 1.03, 0, 0.1), 40, 0.05, side), 1))
+    parts += [tone(o, 0) for o in stroke([(x * 0.3, -0.7, 0.02), (x * 0.3, -0.7, 0.18)], 0.105)]
+objects.append(finish(parts, "robot"))
 
 # --- pencil: hex body, ferrule, eraser, sharpened tip ------------------------------
 R = 0.42

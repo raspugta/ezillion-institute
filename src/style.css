@@ -142,6 +142,10 @@ tbody th a { text-decoration: none; }
 /* --- apply ---------------------------------------------------------------------------------- */
 .apply { padding: 12vh var(--gutter) 24vh; display: grid; grid-template-columns: 1fr minmax(0, 34rem); gap: 3rem clamp(2rem, 8vw, 9rem); align-items: start; }
 .apply h2 { font-size: clamp(3.25rem, 10vw, 11.5rem); line-height: 0.86; }
+.contact { display: grid; gap: 1.1rem; margin-top: clamp(2rem, 4vw, 4rem); }
+.contact dt { font-size: 1.0625rem; }
+.contact dd { font-size: clamp(1.35rem, 2vw, 2.1rem); font-weight: 750; letter-spacing: -0.03em; line-height: 1.15; }
+.contact a { text-decoration-thickness: 2px; text-underline-offset: 0.18em; }
 .form { display: grid; gap: 1.35rem; }
 .field { display: grid; gap: 0.35rem; font-weight: 650; font-size: 1.0625rem; }
 .field input, .field select, .field textarea {

@@ -14,7 +14,7 @@ const EYE = 0.4;
 
 // resting pose of each course object: x tilt, y turn, size
 const POSES = {
-  network: [0.15, 0.3], bubble: [0.1, -0.42], gamepad: [0.3, -0.35], pencil: [0.1, 0.35],
+  network: [0.15, 0.3], bubble: [0.1, -0.42], gamepad: [0.3, -0.35], robot: [0.1, -0.42], pencil: [0.1, 0.35],
   clapper: [0.12, -0.5], stack: [0.42, 0.6, 0.88], lock: [0.12, -0.45],
 };
 

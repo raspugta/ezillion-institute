@@ -134,18 +134,15 @@ document.addEventListener('click', (e) => {
 $('.form').addEventListener('submit', (e) => {
   e.preventDefault();
   const form = e.currentTarget;
-  const { name, email, program, message } = form.elements;
+  const { name, program, message } = form.elements;
   const badName = !name.value.trim();
-  const badEmail = !email.value.trim() || !email.validity.valid;
   name.setAttribute('aria-invalid', badName);
-  email.setAttribute('aria-invalid', badEmail);
-  $('.form__error').textContent = badName ? 'Add your name so we know who is writing.'
-    : badEmail ? 'That email address looks incomplete.' : '';
-  if (badName || badEmail) return (badName ? name : email).focus();
+  $('.form__error').textContent = badName ? 'Add your name so we know who is writing.' : '';
+  if (badName) return name.focus();
 
-  const subject = `Application: ${program.value}`;
-  const text = `Name: ${name.value.trim()}\nEmail: ${email.value.trim()}\nCourse: ${program.value}\n\n${message.value.trim()}`;
-  window.location.href = `mailto:${contact.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
+  const wants = message.value.trim();
+  const text = `Hi Ezillion Academy, I am ${name.value.trim()}. I want to join: ${program.value}.${wants ? `\n\nWhat I want to make: ${wants}` : ''}`;
+  window.open(`https://wa.me/${contact.phone.replace(/\D/g, '')}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
 });
 
 // --- entrances -----------------------------------------------------------------------------

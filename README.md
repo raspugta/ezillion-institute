@@ -1,4 +1,4 @@
-# Ezillion Institute website
+# Ezillion Academy website
 
     npm install
     npm run dev        # http://127.0.0.1:5173
@@ -7,11 +7,14 @@
 ## Change the content
 
 Everything you are likely to edit is in `src/content.js`: courses, lengths,
-formats, colours, the four method steps and the admissions email. Add, remove
+formats, colours, the four method steps, phone number, Instagram
+handle and city. Add, remove
 or reorder courses there and the page adjusts.
 
-**Still placeholder:** the length, format, level and description of every
-course, and `admissions@example.com`.
+The application form opens WhatsApp to the phone number, message filled in.
+
+**Still placeholder:** the length, format, level, topics and description of
+every course.
 
 ## Deploy
 

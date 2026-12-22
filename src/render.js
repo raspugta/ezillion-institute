@@ -32,8 +32,12 @@ export function render() {
   $('.form select').innerHTML = programs.map((p) => `<option>${p.title}</option>`).join('')
     + '<option>Not sure yet</option>';
 
-  const mail = $('[data-email]');
-  mail.href = `mailto:${contact.email}`;
-  mail.textContent = contact.email;
+  const fill = (name, text, href) => document.querySelectorAll(`[data-${name}]`).forEach((el) => {
+    el.textContent = text;
+    if (href) el.href = href;
+  });
+  fill('phone', contact.phone, `tel:${contact.phone.replaceAll(' ', '')}`);
+  fill('instagram', `@${contact.instagram}`, `https://www.instagram.com/${contact.instagram}/`);
+  fill('place', contact.place);
   $('[data-year]').textContent = new Date().getFullYear();
 }
