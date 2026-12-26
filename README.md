@@ -19,7 +19,8 @@ every course.
 ## Deploy
 
 Every push to `main` builds the site and publishes it to GitHub Pages
-(`.github/workflows/deploy.yml`). If the address changes, update the `og:`
+(`.github/workflows/deploy.yml`). The site lives at https://ezillion.in (DNS at Hostinger, domain set in the
+repository's Pages settings). If the address changes, update the `og:`
 links in `index.html`.
 
 ## How it works
