@@ -1,0 +1,18 @@
+/* The privacy page: plain text, no 3D. Colours, type and buttons come from the main sheet. */
+@import './style.css';
+
+.top { display: flex; justify-content: space-between; align-items: center; padding: 1.25rem var(--gutter); font-size: 1.0625rem; }
+.policy { padding: clamp(3rem, 9vw, 8rem) var(--gutter) clamp(4rem, 10vw, 9rem); }
+.policy h1 { font-size: clamp(3rem, 10vw, 11rem); line-height: 0.88; margin-left: -0.04em; }
+.policy__date { margin-top: clamp(1.5rem, 3vw, 2.5rem); font-weight: 650; }
+.policy__intro { margin: 1rem 0 clamp(3rem, 7vw, 6rem); max-width: 26em; font-size: clamp(1.3rem, 2.1vw, 2rem); line-height: 1.3; text-wrap: pretty; }
+.policy section { display: grid; grid-template-columns: 1fr minmax(0, 40rem); gap: 1rem clamp(2rem, 6vw, 7rem); padding: clamp(1.75rem, 3vw, 2.75rem) 0; border-top: 2px solid var(--ink); }
+.policy section:last-child { border-bottom: 2px solid var(--ink); }
+.policy h2 { font-size: clamp(1.6rem, 2.6vw, 2.75rem); font-weight: 750; letter-spacing: -0.03em; line-height: 1; }
+.policy section p + p, .policy ul + p { margin-top: 1rem; }
+.policy ul { list-style: disc; padding-left: 1.2em; }
+.policy li + li { margin-top: 0.5rem; }
+.policy address { font-style: normal; }
+.policy a { text-underline-offset: 0.2em; }
+
+@media (max-width: 820px) { .policy section { grid-template-columns: 1fr; } }

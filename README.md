@@ -16,6 +16,9 @@ The application form opens WhatsApp to the phone number, message filled in.
 **Still placeholder:** the length, format, level, topics and description of
 every course.
 
+The privacy policy is its own page, `privacy/index.html`. If the text changes,
+change its date too.
+
 ## Deploy
 
 Every push to `main` builds the site and publishes it to GitHub Pages
